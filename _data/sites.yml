@@ -53,6 +53,11 @@
   method: mediaquery
   last_checked: 2025-07-16
 
+- domain: antgames.ai
+  url: https://antgames.ai/
+  method: darkonly
+  last_checked: 2026-12-03
+
 - domain: arkai.win
   url: https://arkai.win/
   method: darkonly
@@ -977,8 +982,3 @@
   url: https://zwbetz.com/
   method: javascript
   last_checked: 2024-02-27
-
-- domain: antgames.ai
-  url: https://antgames.ai/
-  method: darkonly
-  last_checked: 2026-12-02
