@@ -593,6 +593,11 @@
   method: mediaquery
   last_checked: 2023-02-27
 
+- domain: mandylucia.com
+  url: https://mandylucia.com/
+  method: darkonly
+  last_checked: 2026-11-19
+
 - domain: map.scientiac.space
   url: https://map.scientiac.space/
   method: javascript
@@ -992,8 +997,3 @@
   url: https://zwbetz.com/
   method: javascript
   last_checked: 2024-02-27
-
-- domain: mandylucia.com
-  url: https://mandylucia.com/
-  method: darkonly
-  last_checked: 2026-11-19
