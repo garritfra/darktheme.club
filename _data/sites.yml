@@ -708,6 +708,11 @@
   method: mediaquery
   last_checked: 2026-10-20
 
+- domain: paraploo.com
+  url: https://paraploo.com/
+  method: mediaquery
+  last_checked: 2026-11-30
+
 - domain: perrotta.dev
   url: https://perrotta.dev/
   method: mediaquery
@@ -1012,8 +1017,3 @@
   url: https://zwbetz.com/
   method: javascript
   last_checked: 2024-02-27
-
-- domain: paraploo.com
-  url: https://paraploo.com/
-  method: mediaquery
-  last_checked: 2026-11-30
