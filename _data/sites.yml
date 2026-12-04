@@ -413,6 +413,11 @@
   method: javascript
   last_checked: 2023-07-04
 
+- domain: hisvirusness.com
+  url: https://hisvirusness.com/
+  method: darkonly
+  last_checked: 2026-22-11
+
 - domain: home.hedy.dev
   url: https://home.hedy.dev/
   method: mediaquery
@@ -592,6 +597,11 @@
   url: https://madelinepritchard.net/
   method: mediaquery
   last_checked: 2023-02-27
+
+- domain: mandylucia.com
+  url: https://mandylucia.com/
+  method: darkonly
+  last_checked: 2026-11-19
 
 - domain: map.scientiac.space
   url: https://map.scientiac.space/
@@ -853,6 +863,11 @@
   method: mediaquery
   last_checked: 2026-11-27
 
+- domain: talos-ledger.pages.dev
+  url: https://talos-ledger.pages.dev/
+  method: mediaquery
+  last_checked: 2026-12-04
+
 - domain: tauri.app
   url: https://tauri.app/
   method: javascript
@@ -953,6 +968,11 @@
   method: darkonly
   last_checked: 2022-07-20
 
+- domain: webfanaat.nl
+  url: https://webfanaat.nl/
+  method: darkonly
+  last_checked: 2026-11-01
+
 - domain: whoisyoges.eu.org
   url: https://whoisyoges.eu.org/
   method: darkonly
@@ -967,6 +987,11 @@
   url: https://yellowduckyapps.com/
   method: mediaquery
   last_checked: 2025-07-31
+
+- domain: yellowtomato.app
+  url: https://yellowtomato.app/
+  method: mediaquery
+  last_checked: 2026-11-15
 
 - domain: zacharykai.net
   url: https://zacharykai.net/
