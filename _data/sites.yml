@@ -1017,3 +1017,8 @@
   url: https://zwbetz.com/
   method: javascript
   last_checked: 2024-02-27
+
+- domain: mtg.slashdev.space
+  url: https://mtg.slashdev.space/
+  method: mediaquery
+  last_checked: 2026-12-04
