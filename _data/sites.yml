@@ -303,6 +303,11 @@
   method: unknown
   last_checked: 2022-07-16
 
+- domain: ebourgess.dev
+  url: https://ebourgess.dev/
+  method: javascript
+  last_checked: 2026-11-27
+
 - domain: ege.esin.net
   url: https://ege.esin.net/
   method: mediaquery
@@ -1007,8 +1012,3 @@
   url: https://zwbetz.com/
   method: javascript
   last_checked: 2024-02-27
-
-- domain: ebourgess.dev
-  url: https://ebourgess.dev/
-  method: javascript
-  last_checked: 2026-11-27
