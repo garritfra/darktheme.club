@@ -413,6 +413,11 @@
   method: javascript
   last_checked: 2023-07-04
 
+- domain: hisvirusness.com
+  url: https://hisvirusness.com/
+  method: darkonly
+  last_checked: 2026-22-11
+
 - domain: home.hedy.dev
   url: https://home.hedy.dev/
   method: mediaquery
@@ -997,8 +1002,3 @@
   url: https://zwbetz.com/
   method: javascript
   last_checked: 2024-02-27
-
-- domain: hisvirusness.com
-  url: https://hisvirusness.com/
-  method: darkonly
-  last_checked: 2026-22-11
