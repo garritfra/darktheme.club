@@ -1,8 +1,3 @@
-- domain: webfanaat.nl
-  url: https://webfanaat.nl/
-  method: darkonly
-  last_checked: 2026-11-01
-  
 - domain: 1clicklinux.org
   url: https://1clicklinux.org/
   method: mediaquery
@@ -957,6 +952,11 @@
   url: https://watch3r.app/
   method: darkonly
   last_checked: 2022-07-20
+
+- domain: webfanaat.nl
+  url: https://webfanaat.nl/
+  method: darkonly
+  last_checked: 2026-11-01
 
 - domain: whoisyoges.eu.org
   url: https://whoisyoges.eu.org/
