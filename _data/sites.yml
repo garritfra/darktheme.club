@@ -823,6 +823,11 @@
   method: javascript
   last_checked: 2023-03-01
 
+- domain: shivangswain.com
+  url: https://shivangswain.com/
+  method: mediaquery
+  last_checked: 2026-12-09
+
 - domain: shockbs.com
   url: https://shockbs.com/
   method: javascript
