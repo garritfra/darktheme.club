@@ -1,8 +1,3 @@
-- domain: studyingermanyhub.com
-  url: https://studyingermanyhub.com/
-  method: mediaquery
-  last_checked: 2026-12-04
-
 - domain: 1clicklinux.org
   url: https://1clicklinux.org/
   method: mediaquery
@@ -857,6 +852,11 @@
   url: https://storydragon.nl
   method: mediaquery
   last_checked: 2023-11-13
+
+- domain: studyingermanyhub.com
+  url: https://studyingermanyhub.com/
+  method: mediaquery
+  last_checked: 2026-12-04
 
 - domain: sudocss.vercel.app
   url: https://sudocss.vercel.app/
