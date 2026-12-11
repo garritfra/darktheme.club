@@ -638,10 +638,10 @@
   method: darkonly
   last_checked: 2023-10-12
 
-- domain: mrkod.eu.org
-  url: https://mrkod.eu.org/
+- domain: mrkod.cc
+  url: https://mrkod.cc/
   method: darkonly
-  last_checked: 2024-07-17
+  last_checked: 2026-12-06
 
 - domain: mtg.slashdev.space
   url: https://mtg.slashdev.space/
