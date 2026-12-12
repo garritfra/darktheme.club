@@ -1027,3 +1027,8 @@
   url: https://zwbetz.com/
   method: javascript
   last_checked: 2024-02-27
+
+- domain: huginai.com
+  url: https://huginai.com/
+  method: darkonly
+  last_checked: 2026-12-12
