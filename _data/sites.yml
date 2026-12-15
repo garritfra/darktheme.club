@@ -853,6 +853,11 @@
   method: darkonly
   last_checked: 2026-11-04
 
+- domain: stenink.com
+  url: https://stenink.com/
+  method: darkonly
+  last_checked: 2026-12-11
+
 - domain: stevebarnes.org
   url: https://stevebarnes.org
   method: darkonly
@@ -1037,8 +1042,3 @@
   url: https://zwbetz.com/
   method: javascript
   last_checked: 2024-02-27
-
-- domain: stenink.com
-  url: https://stenink.com/
-  method: darkonly
-  last_checked: 2026-12-11
