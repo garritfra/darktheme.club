@@ -1,8 +1,3 @@
-- domain: filiurskyi.github.io
-  url: https://filiurskyi.github.io/
-  method: javascript
-  last_checked: 2026-12-09
-
 - domain: 1clicklinux.org
   url: https://1clicklinux.org/
   method: mediaquery
@@ -352,6 +347,11 @@
   url: https://ferrad.as/
   method: mediaquery
   last_checked: 2023-06-04
+
+- domain: filiurskyi.github.io
+  url: https://filiurskyi.github.io/
+  method: javascript
+  last_checked: 2026-12-09
 
 - domain: foreverliketh.is
   url: https://foreverliketh.is/
