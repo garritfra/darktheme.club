@@ -1,3 +1,8 @@
+- domain: fedi.ovh
+  url: https://fedi.ovh/
+  method: mediaquery
+  last_checked: 2026-12-12
+
 - domain: 1clicklinux.org
   url: https://1clicklinux.org/
   method: mediaquery
