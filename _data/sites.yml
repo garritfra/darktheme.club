@@ -593,6 +593,11 @@
   method: mediaquery
   last_checked: 2026-06-12
 
+- domain: lukasmarquardt.com
+  url: https://www.lukasmarquardt.com/
+  method: mediaquery
+  last_checked: 2026-12-07
+
 - domain: lumpyspaghetti.space
   url: https://lumpyspaghetti.space/
   method: unknown
@@ -1027,8 +1032,3 @@
   url: https://zwbetz.com/
   method: javascript
   last_checked: 2024-02-27
-
-- domain: lukasmarquardt.com
-  url: https://www.lukasmarquardt.com/
-  method: mediaquery
-  last_checked: 2026-12-07
