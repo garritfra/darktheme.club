@@ -313,6 +313,11 @@
   method: mediaquery
   last_checked: 2025-04-10
 
+- domain: egor.digital
+  url: https://egor.digital/
+  method: darkonly
+  last_checked: 2026-12-16
+
 - domain: eklausmeier.goip.de
   url: https://eklausmeier.goip.de/
   method: javascript
