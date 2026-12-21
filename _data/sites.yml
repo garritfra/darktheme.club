@@ -853,6 +853,11 @@
   method: javascript
   last_checked: 2023-03-01
 
+- domain: shivammahajan.com
+  url: https://shivammahajan.com/
+  method: javascript
+  last_checked: 2026-12-17
+
 - domain: shockbs.com
   url: https://shockbs.com/
   method: javascript
@@ -1062,8 +1067,3 @@
   url: https://zwbetz.com/
   method: javascript
   last_checked: 2024-02-27
-
-- domain: shivammahajan.com
-  url: https://shivammahajan.com/
-  method: javascript
-  last_checked: 2026-12-17
