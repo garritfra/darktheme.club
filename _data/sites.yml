@@ -743,6 +743,11 @@
   method: mediaquery
   last_checked: 2026-11-30
 
+- domain: pepehost.eu
+  url: https://pepehost.eu/en/
+  method: darkonly
+  last_checked: 2026-12-20
+
 - domain: perrotta.dev
   url: https://perrotta.dev/
   method: mediaquery
