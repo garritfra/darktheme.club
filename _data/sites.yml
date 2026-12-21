@@ -28,6 +28,11 @@
   method: mediaquery
   last_checked: 2024-01-11
 
+- domain: aintronerd.com
+  url: https://aintronerd.com/
+  method: darkonly
+  last_checked: 2026-12-19
+
 - domain: aitrack.work
   url: https://aitrack.work/
   method: javascript
@@ -1067,8 +1072,3 @@
   url: https://zwbetz.com/
   method: javascript
   last_checked: 2024-02-27
-
-- domain: aintronerd.com
-  url: https://aintronerd.com/
-  method: darkonly
-  last_checked: 2026-12-19
