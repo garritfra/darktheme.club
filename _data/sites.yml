@@ -668,6 +668,11 @@
   method: darkonly
   last_checked: 2023-10-12
 
+- domain: mont3.ch
+  url: https://mont3.ch/
+  method: darkonly
+  last_checked: 2026-12-23
+
 - domain: mrkod.cc
   url: https://mrkod.cc/
   method: darkonly
