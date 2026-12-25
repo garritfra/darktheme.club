@@ -833,6 +833,11 @@
   method: darkonly
   last_checked: 2026-10-03
 
+- domain: sameerbajaj.com
+  url: https://sameerbajaj.com/
+  method: mediaquery
+  last_checked: 2026-12-25
+
 - domain: scientiac.space
   url: https://scientiac.space/
   method: javascript
