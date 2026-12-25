@@ -963,6 +963,11 @@
   method: javascript
   last_checked: 2026-06-15
 
+- domain: textsvgai.com
+  url: https://textsvgai.com/
+  method: mediaquery
+  last_checked: 2026-12-19
+
 - domain: thatmlopsguy.github.io
   url: https://thatmlopsguy.github.io/
   method: darkonly
