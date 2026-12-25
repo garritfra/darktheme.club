@@ -613,6 +613,11 @@
   method: mediaquery
   last_checked: 2022-07-17
 
+- domain: localsongai.com
+  url: https://localsongai.com/
+  method: javascript
+  last_checked: 2026-12-20
+
 - domain: loorjoal.netlify.app
   url: https://loorjoal.netlify.app/
   method: mediaquery
