@@ -283,6 +283,11 @@
   method: mediaquery
   last_checked: 2025-11-20
 
+- domain: dmwp.1337.cx
+  url: http://dmwp.1337.cx
+  method: darkonly
+  last_checked: 2026-12-19
+
 - domain: dospuntostr.es
   url: http://dospuntostr.es/en/
   method: javascript
