@@ -518,6 +518,11 @@
   method: mediaquery
   last_checked: 2025-09-05
 
+- domain: jkartik.in
+  url: https://jkartik.in/
+  method: javascript
+  last_checked: 2026-12-30
+
 - domain: joelchrono.xyz
   url: https://joelchrono.xyz
   method: mediaquery
