@@ -688,6 +688,11 @@
   method: mediaquery
   last_checked: 2026-12-04
 
+- domain: mytalkie.app
+  url: https://mytalkie.app/
+  method: darkonly
+  last_checked: 2026-12-30
+
 - domain: nali.org
   url: https://nali.org/
   method: javascript
