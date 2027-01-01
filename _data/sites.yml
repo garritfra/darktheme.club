@@ -778,6 +778,11 @@
   method: darkonly
   last_checked: 2026-12-20
 
+- domain: perrinyong.com
+  url: https://perrinyong.com/en/
+  method: javascript
+  last_checked: 2027-01-01
+
 - domain: perrotta.dev
   url: https://perrotta.dev/
   method: mediaquery
