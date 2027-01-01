@@ -213,6 +213,11 @@
   method: mediaquery
   last_checked: 2022-07-21
 
+- domain: codegy.de
+  url: https://codegy.de/
+  method: mediaquery
+  last_checked: 2026-12-31
+
 - domain: codingotaku.com
   url: https://codingotaku.com
   method: mediaquery
