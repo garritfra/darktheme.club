@@ -753,6 +753,11 @@
   method: mediaquery
   last_checked: 2023-11-19
 
+- domain: osrsitems.com
+  url: https://osrsitems.com/
+  method: darkonly
+  last_checked: 2026-12-31
+
 - domain: ozcanoguz.com.tr
   url: https://ozcanoguz.com.tr/
   method: darkonly
@@ -1102,8 +1107,3 @@
   url: https://zwbetz.com/
   method: javascript
   last_checked: 2024-02-27
-
-- domain: osrsitems.com
-  url: https://osrsitems.com/
-  method: darkonly
-  last_checked: 2026-12-31
