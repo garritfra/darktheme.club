@@ -763,6 +763,11 @@
   method: darkonly
   last_checked: 2026-12-31
 
+- domain: osrsxptable.com
+  url: https://osrsxptable.com/
+  method: darkonly
+  last_checked: 2027-01-01
+
 - domain: ozcanoguz.com.tr
   url: https://ozcanoguz.com.tr/
   method: darkonly
