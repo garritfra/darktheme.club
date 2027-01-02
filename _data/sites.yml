@@ -1103,6 +1103,11 @@
   method: mediaquery
   last_checked: 2026-11-15
 
+- domain: lobbyclip.com
+  url: https://www.lobbyclip.com/
+  method: javascript
+  last_checked: 2026-12-29
+
 - domain: zacharykai.net
   url: https://zacharykai.net/
   method: mediaquery
