@@ -563,6 +563,11 @@
   method: unknown
   last_checked: 2024-08-31
 
+- domain: kavunenko.com
+  url: https://kavunenko.com/
+  method: mediaquery
+  last_checked: 2027-01-02
+
 - domain: kidl.at
   url: https://kidl.at/
   method: mediaquery
